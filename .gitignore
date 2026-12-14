@@ -1,0 +1,15 @@
+# Local project notes, backups and host state
+/rollback/
+/task_plan.md
+/progress.md
+/findings.md
+/session_context.md
+/.planning/
+/.agents/
+/.claude/
+/.opencode/
+/.pi/
+/.env*
+*.bak
+__pycache__/
+*.pyc
